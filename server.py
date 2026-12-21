@@ -8,7 +8,8 @@ import secrets
 
 
 app = FastAPI()
-TAGRET_FILE = Path("C:\\Users\\Dhruv_J\\Desktop\\Syllabus X\\417-AI-X.pdf")
+p = input("Enter the path of the file: ")
+TAGRET_FILE = Path(p)
 
 def make_token():
     """ Makes token for the file download url """
