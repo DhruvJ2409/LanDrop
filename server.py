@@ -9,6 +9,8 @@ import secrets
 
 app = FastAPI()
 p = input("Enter the path of the file: ")
+p = p.strip().strip("\'")
+p = p.strip().strip("'\"")
 TAGRET_FILE = Path(p)
 
 def make_token():
