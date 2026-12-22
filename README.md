@@ -49,7 +49,8 @@ Enter the file path when prompted and scan the QR code printed in the terminal f
 
 ## Firewall
 
-Uvicorn binds to 0.0.0.0 on TCP port 9000. If the page times out on your phone, allow inbound connections on TCP port 9000 in Windows Defender Firewall (or allow Python on Private networks).
+Uvicorn binds to 0.0.0.0 on TCP port 9000. If the page times out on your phone, allow inbound connections on TCP port 9000 in Windows Defender Firewall (or allow Python on your Private/Public (whichever one you are connected to) network).
+** Use this tool within trusted networks for safety. **
 
 ## Planned
 
